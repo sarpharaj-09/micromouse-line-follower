@@ -18,7 +18,7 @@ void setup() {
   qtr.setSensorPins((const uint8_t[]){A0, A1, A2, A3, A4, A5, A6, A7}, sensorCount);
   
   // Optional: Set analog reference (default is 5V)
-  // analogReference(DEFAULT); // 5V
+ //  analogReference(DEFAULT); // 5V
   //analogReference(INTERNAL); // 1.1V (for 3.3V systems)
   
   delay(1000);

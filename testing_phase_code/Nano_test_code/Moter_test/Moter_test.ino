@@ -34,14 +34,15 @@ void setup() {
 void loop() {
   if (Serial.available() > 0) {
     char cmd = Serial.read();
+    forward();
     
-    switch(cmd) {
-      case 'F': forward(); break;
-      case 'B': backward(); break;
-      case 'L': left(); break;
-      case 'R': right(); break;
-      case 'S': brake(); break;
-    }
+    // switch(cmd) {
+    //   case 'F': forward(); break;
+    //   case 'B': backward(); break;
+    //   case 'L': left(); break;
+    //   case 'R': right(); break;
+    //   case 'S': brake(); break;
+    // }
   }
 }
 

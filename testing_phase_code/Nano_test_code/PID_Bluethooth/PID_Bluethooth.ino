@@ -2,14 +2,21 @@
 #include <QTRSensors.h>
 
 // Motor pins
-#define AIN1 8
+// #define AIN1 8
 
-#define BIN1 5
-#define AIN2 9
-#define BIN2 4
-#define PWMA 6
-#define PWMB 3
-#define STBY 10
+// #define BIN1 5
+// #define AIN2 9
+// #define BIN2 4
+// #define PWMA 6
+// #define PWMB 3
+ #define STBY 2
+#define AIN1 5
+#define BIN1 6
+#define AIN2 4
+#define BIN2 8
+
+#define PWMA 3
+#define PWMB 9
 
 const int offsetA = 1;
 const int offsetB = 1;
@@ -26,9 +33,9 @@ unsigned int sensors1[NUM_SENSORS];
 QTRSensors qtra;
 
 // PID Parameters - Adjustable via Bluetooth
-float kp = 0.1;
+float kp = 0.161;
 float ki = 0.0;
-float kd = 2.1;
+float kd = 0.8;
 
 // Speed settings
 int maxSpeed = 180;
@@ -59,7 +66,8 @@ void setup() {
   
   // Configure sensors
   qtra.setTypeAnalog();
-  qtra.setSensorPins((const uint8_t[]) {A0, A1, A2, A3, A4, A5, A6, A7}, NUM_SENSORS);
+  //qtra.setSensorPins((const uint8_t[]) {A0, A1, A2, A3, A4, A5, A6, A7}, NUM_SENSORS);
+   qtra.setSensorPins((const uint8_t[]) {A7, A6, A5, A4, A3, A2, A1, A0}, NUM_SENSORS);
   qtra.setTimeout(SENSOR_TIMEOUT);
 
   // Configure pins
