@@ -1,0 +1,11 @@
+# KiCad
+**/.history/
+**/*-backups/
+**/*.lck
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Nested external repositories
+/ESP32/pcb_v2/MP1584_buck/

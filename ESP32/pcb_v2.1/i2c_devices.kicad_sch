@@ -1,0 +1,234 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "53623057-b503-49d6-afa8-f418935b1f31")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 153.67 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07ce5f0e-c626-4a88-a319-6e8e4905cb97")
+	)
+	(junction
+		(at 144.78 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aaa5119c-77bd-442f-95e7-3c851d6ef339")
+	)
+	(wire
+		(pts
+			(xy 144.78 88.9) (xy 173.99 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "228d2bbd-9bcf-4c58-8908-4c7778edef58")
+	)
+	(wire
+		(pts
+			(xy 153.67 66.04) (xy 153.67 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34493c5d-dac9-488b-b6ff-d45752fa4860")
+	)
+	(wire
+		(pts
+			(xy 153.67 96.52) (xy 173.99 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63154768-645e-49e4-92d4-a590119e3b43")
+	)
+	(wire
+		(pts
+			(xy 132.08 88.9) (xy 144.78 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b9de6b2-c1c4-420f-ab74-660c2381606a")
+	)
+	(wire
+		(pts
+			(xy 132.08 96.52) (xy 153.67 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca929df0-34d5-4d1c-9a4a-7e27dce235d6")
+	)
+	(wire
+		(pts
+			(xy 144.78 66.04) (xy 144.78 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f83dbb-4856-4551-aeb7-00bc14cd4949")
+	)
+	(hierarchical_label "SCL"
+		(shape bidirectional)
+		(at 144.78 66.04 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65ab16a3-36eb-4165-b8fc-5a1cd76fe158")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 153.67 66.04 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9984839c-d454-4b89-89c7-e6d69ee73148")
+	)
+	(sheet
+		(at 96.52 72.39)
+		(size 35.56 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55251899-8c05-4af4-a351-76d9e3a49275")
+		(property "Sheetname" "OLED Display"
+			(at 96.52 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 96.52 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 132.08 88.9 0)
+			(uuid "2684f07d-f7d4-4e3f-a08f-ef91f031d7d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 132.08 96.52 0)
+			(uuid "aa0f8f24-971d-4c27-95a4-203691bd2d59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "pcb_v2.1"
+				(path "/996c9944-02a6-4740-af25-5176afdae17f/7ca11c77-0402-490e-ac52-a032ec0c5fee"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 72.39)
+		(size 35.56 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe9900a7-7c8d-43c0-8318-c13c8b6810fa")
+		(property "Sheetname" "IMU"
+			(at 173.99 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "imu.kicad_sch"
+			(at 173.99 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 173.99 88.9 180)
+			(uuid "d8be8b7f-6429-4614-8c72-cedfc4be1a8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 173.99 96.52 180)
+			(uuid "0d65c8e7-1d83-473e-97ee-6b48ef184f42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pcb_v2.1"
+				(path "/996c9944-02a6-4740-af25-5176afdae17f/7ca11c77-0402-490e-ac52-a032ec0c5fee"
+					(page "9")
+				)
+			)
+		)
+	)
+)

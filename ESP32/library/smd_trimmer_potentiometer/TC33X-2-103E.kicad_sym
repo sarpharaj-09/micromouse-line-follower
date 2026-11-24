@@ -1,0 +1,115 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "TC33X-2-103E" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "R" (id 0) (at 3.05115 3.81394 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "TC33X-2-103E" (id 1) (at 2.54208 -5.08417 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "TC33X-2-103E:TRIM_TC33X-2-103E" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TC33X-2-103E_Bourns.pdf" (id 3) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TC33X-2-103E_Bourns.pdf" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "DESCRIPTION" "Trimmer, Rest 10 Kilohms, SMD, Pwr-Rtg 0.1W, Dim 0.15inLx0.118inWx0.047inH | Bourns TC33X-2-103E" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Bourns" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MPN" "TC33X-2-103E" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PACKAGE" "Bourns" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "SOD-23 Bourns" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SOURCE_URL" "https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "TC33X-2-103E_0_0"
+      (polyline
+        (pts (xy 5.08 0.0) (xy 4.572 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 4.572 0.0) (xy 3.81 -1.016)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 3.81 -1.016) (xy 2.54 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 1.27) (xy 1.27 -1.016)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 -1.016) (xy 0.0 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 1.27) (xy -1.27 -1.016)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -1.27 -1.016) (xy -2.54 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 1.27) (xy -3.81 -1.016)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.81 -1.016) (xy -4.572 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.572 0.0) (xy -5.08 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 1.27) (xy -1.27 2.54)) (stroke (width 0.2032))
+      )
+      (polyline
+        (pts (xy 1.27 2.54) (xy 0.0 1.27)) (stroke (width 0.2032))
+      )
+      (polyline
+        (pts (xy -1.27 2.54) (xy 1.27 2.54)) (stroke (width 0.2032))
+      )
+      (polyline
+        (pts (xy -1.397 -2.286) (xy 1.143 -2.286)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 1.143 -2.286) (xy -0.127 -2.921)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.127 -2.921) (xy -0.127 -1.651)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.127 -1.651) (xy 1.143 -2.286)) (stroke (width 0.1524))
+      )
+      (pin passive line (at 10.16 0.0 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 0.0 7.62 270.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -10.16 0.0 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)
