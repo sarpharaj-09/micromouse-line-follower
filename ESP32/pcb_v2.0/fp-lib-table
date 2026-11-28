@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Battery") (type "KiCad") (uri "C:/projects/micromouse/micromouse-line-follower/ESP32/library/Battery.pretty") (options "") (descr ""))
+)

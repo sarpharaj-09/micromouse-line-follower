@@ -41,8 +41,7 @@ Typical I2C address: `0x3C` (confirm the actual module address).
 | GND | GND |
 | SDA | GPIO21 |
 | SCL | GPIO22 |
-| AD0 | GND (address `0x68`) |
-| INT | GPIO12 |
+| INT | GPIO |
 
 The OLED and MPU6050 share the same I2C bus. Their usual addresses (`0x3C` and `0x68`) are different, so they can operate together.
 
@@ -61,8 +60,8 @@ GPIO12 (MTDI) is an ESP32 strapping pin used to select the flash supply voltage.
 | TB6612FNG pin | ESP32 connection |
 |---|---|
 | PWMA | GPIO4 |
-| AIN1 | GPIO16 |
-| AIN2 | GPIO17 |
+| AIN1 | GPIO14 |
+| AIN2 | GPIO13 |
 | PWMB | GPIO19 |
 | BIN1 | GPIO23 |
 | BIN2 | GPIO18 |
@@ -79,9 +78,9 @@ GPIO12 (MTDI) is an ESP32 strapping pin used to select the flash supply voltage.
 
 | Button | ESP32 GPIO | Function |
 |---|---:|---|
-| SW1 | GPIO14 | UP / previous item |
-| SW2 | GPIO15 | DOWN / next item |
-| SW3 | GPIO13 | SELECT / confirm; long press = BACK |
+| SW1 | GPIO15 | UP / previous item |
+| SW2 | GPIO16(RX2) | DOWN / next item |
+| SW3 | GPIO5 | SELECT / confirm; long press = BACK |
 
 **Wiring:** Each button connects its GPIO to GND when pressed. Use a 10 kΩ pull-up to 3.3 V or the ESP32 internal pull-up. Pressed = LOW; released = HIGH.
 
@@ -91,7 +90,7 @@ GPIO15 is a strapping pin. The selected circuit has reportedly passed the user's
 
 | LED | ESP32 GPIO | Function |
 |---|---:|---|
-| External status LED | GPIO5 | Firmware-defined status indication |
+| External status LED | GPIO12 | Firmware-defined status indication |
 | Onboard DevKit LED | GPIO2 | Built-in LED; reserved, no external button/peripheral |
 
 **External status LED wiring:** GPIO5 → 330 Ω series resistor → LED anode; LED cathode → GND.
