@@ -2,6 +2,8 @@
 
 <p align="center">
   <img src="media/V1/bot_top_view.jpg" alt="Micromouse Robot - Top View" width="500"/>
+  <img src="ESP32/media/images/orthograph_view.png" alt="ESP32 PCB v2.1 - Orthographic 3D View" width="500"/>
+  <br><em>Previous assembled robot (left) and the new ESP32 PCB v2.1 3D assembly (right)</em>
 </p>
 
 <p align="center">
@@ -14,7 +16,8 @@
   <img src="https://img.shields.io/badge/ESP32-Ready-orange?logo=espressif" alt="ESP32"/>
   <img src="https://img.shields.io/badge/C++-Professional-yellow?logo=cplusplus" alt="C++"/>
   <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License"/>
-  <img src="https://img.shields.io/badge/Status-Active_Development-green" alt="Status"/>
+  <img src="https://img.shields.io/badge/Status-Developing-orange" alt="Status"/>
+  <img src="https://img.shields.io/badge/PCB-Design_Completed-brightgreen" alt="PCB Design Completed"/>
 </p>
 
 ---
@@ -334,6 +337,27 @@ START
 
 ### Technical Diagrams
 
+#### ESP32 PCB v2.1
+
+<p align="center">
+  <img src="ESP32/media/images/orthograph_view.png" alt="ESP32 Micromouse PCB v2.1 orthographic 3D view" width="700"/>
+  <br><em>ESP32 PCB v2.1 - orthographic 3D assembly</em>
+</p>
+
+<p align="center">
+  <img src="ESP32/media/images/top_view.png" alt="ESP32 Micromouse PCB v2.1 top view" width="600"/>
+  <br><em>ESP32 Micromouse v2.1 - top view</em>
+</p>
+
+<p align="center">
+  <img src="ESP32/media/images/pcb_v2.1.png" alt="ESP32 PCB v2.1 assembly render" width="700"/>
+  <br><em>ESP32 PCB v2.1 - complete assembly render</em>
+</p>
+
+**PCB v2.1 Design Files:** [KiCad project](ESP32/pcb_v2.0/) | [3D STEP model](ESP32/pcb_v2.0/pcb_v2.1.step) | [ESP32 documentation](ESP32/README.MD)
+
+---
+
 <p align="center">
   <strong>Demonstration Video - Live Testing</strong><br>
   <video width="420" controls>
@@ -599,11 +623,15 @@ micromouse-line-follower/
 │       └── 3D Models (STEP)      # Mechanical reference
 │
 ├── ESP32/                        # ESP32 PCB Design (KiCAD)
-│   └── pcb_v2/
-│       ├── lineMazeSolver.*      # KiCAD project files
-│       ├── DM-OLED096-636/       # Component library
-│       ├── ESP32-DEVKIT-V1/      # Component library
-│       └── Fabrication outputs   # PDF and manufacturing files
+│   ├── pcb_v2.0/
+│   │   ├── pcb_v2.1.kicad_pro   # KiCAD project
+│   │   ├── pcb_v2.1.kicad_pcb   # PCB layout
+│   │   ├── pcb_v2.1.kicad_sch   # Top-level schematic
+│   │   └── *.kicad_sch          # Subsystem schematics
+│   ├── media/
+│   │   ├── images/              # PCB renders
+│   │   └── video/               # Development recordings
+│   └── README.MD                # ESP32-specific documentation
 │
 ├── micromouse_v1/                # Firmware Project (PlatformIO)
 │   └── micromouse_v1/
