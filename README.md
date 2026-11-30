@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <img src="ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="48%"/>
+  <img src="ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="48%"/>
+  <br><em>PCB v2.1 multi-angle views, including the QTR sensor add-on</em>
+</p>
+
+<p align="center">
   <strong>A sophisticated autonomous line-following robot with intelligent maze-solving capabilities</strong>
 </p>
 
@@ -340,21 +346,16 @@ START
 #### ESP32 PCB v2.1
 
 <p align="center">
-  <img src="ESP32/media/images/orthograph_view.png" alt="ESP32 Micromouse PCB v2.1 orthographic 3D view" width="700"/>
-  <br><em>ESP32 PCB v2.1 - orthographic 3D assembly</em>
+  <img src="ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="700"/>
+  <br><em>ESP32 PCB v2.1 - assembled robot and board views</em>
 </p>
 
 <p align="center">
-  <img src="ESP32/media/images/top_view.png" alt="ESP32 Micromouse PCB v2.1 top view" width="600"/>
-  <br><em>ESP32 Micromouse v2.1 - top view</em>
+  <img src="ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="700"/>
+  <br><em>ESP32 PCB v2.1 with the QTR sensor add-on and printed bracket</em>
 </p>
 
-<p align="center">
-  <img src="ESP32/media/images/pcb_v2.1.png" alt="ESP32 PCB v2.1 assembly render" width="700"/>
-  <br><em>ESP32 PCB v2.1 - complete assembly render</em>
-</p>
-
-**PCB v2.1 Design Files:** [KiCad project](ESP32/pcb_v2.0/) | [3D STEP model](ESP32/pcb_v2.0/pcb_v2.1.step) | [ESP32 documentation](ESP32/README.MD)
+**PCB v2.1 Design Files:** [KiCad project](ESP32/pcb_v2.0/) | [3D STEP model](ESP32/pcb_v2.1/pcb_v2.1.step) | [ESP32 documentation](ESP32/README.MD)
 
 ---
 
