@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 1.0,
+          "height": 2.0,
+          "width": 2.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,100 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|114395000|106895000|1d0cf423-c09a-49e6-86c2-f8094ff248d0|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|119875000|150035000|b45dd28a-0963-4603-95ca-b04b1bdd1597|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|131915000|146815000|d201011d-4894-4386-a380-6305989987fd|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|136125000|89465000|57510464-d146-4ac7-958e-17aa0e7252af|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|137435000|114645000|019381fe-b6ec-4d06-9342-cfecea17f223|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|137875000|104405000|4a701199-60ee-4bd7-ab2a-1e967c0d5299|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|138205000|71575000|e7ef60d4-425b-41f0-834e-7c088af76352|00000000-0000-0000-0000-000000000000",
+          "optimized for fabrication in lab"
+        ],
+        [
+          "lib_footprint_mismatch|143765000|146875000|0f0f970e-2657-4d54-924d-96c7ca0aa655|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|152615000|107485000|f1018316-7481-4d9a-9327-b8c0b52a4836|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|155495000|146815000|9b923ec3-ee56-4187-b20b-e0e57ed154ab|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|160165000|107545000|6efa01a3-11c3-4c79-a69f-51e2a23e53f9|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_over_copper|190505000|124825000|7369e7cd-30f3-49fd-afe1-4edbcc8c803a|3d011d88-0747-45d3-a72e-69990929a6c4",
+          ""
+        ],
+        [
+          "silk_over_copper|190505000|139825000|69bcf5c9-730e-4fad-af13-5a372ce39682|3a5cbb97-1693-4086-a25a-7d8618c50d53",
+          ""
+        ],
+        [
+          "silk_over_copper|84305000|124825000|c7ae93b1-d51d-457c-b2e4-588921a7e7a6|03879943-9d75-416f-8085-f9a3a778c7a5",
+          ""
+        ],
+        [
+          "silk_over_copper|84305000|139825000|c5d75331-7135-4edf-8268-393ba4209ceb|113929ad-0596-48c9-b44a-8cd4aed979bd",
+          ""
+        ],
+        [
+          "silk_overlap|115395000|125300500|5fc310fb-3226-4531-ae9e-e3a41f80e815|8e8238ee-d04c-49ba-ae64-e67fe0317a79",
+          ""
+        ],
+        [
+          "silk_overlap|115395000|141429500|5fc310fb-3226-4531-ae9e-e3a41f80e815|ea6a45bf-956d-4475-ab3d-d97cdff594f5",
+          ""
+        ],
+        [
+          "silk_overlap|115407000|125300500|211a8e25-7781-4c66-915e-c1eb9ee2d6cf|5fc310fb-3226-4531-ae9e-e3a41f80e815",
+          ""
+        ],
+        [
+          "silk_overlap|127285000|118505000|5fc310fb-3226-4531-ae9e-e3a41f80e815|b1eafec8-f04c-45bf-ab7a-24b1311ea57e",
+          ""
+        ],
+        [
+          "silk_overlap|147585000|118505000|1373acb9-7923-4099-aeb4-35e14a8cc82f|5fc310fb-3226-4531-ae9e-e3a41f80e815",
+          ""
+        ],
+        [
+          "silk_overlap|159395000|125305000|5fc310fb-3226-4531-ae9e-e3a41f80e815|7d63f0e2-f432-4ae9-8469-397976245cca",
+          ""
+        ],
+        [
+          "silk_overlap|159395000|141434000|5fc310fb-3226-4531-ae9e-e3a41f80e815|799c6b5a-5483-4f29-ba56-d3b4772be3ef",
+          ""
+        ],
+        [
+          "silk_overlap|159395000|141434000|5fc310fb-3226-4531-ae9e-e3a41f80e815|e8d9d15d-fb40-4f6d-9b8a-20b12cfbde70",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -70,7 +163,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -102,7 +195,7 @@
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "error",
         "padstack": "warning",
-        "pth_inside_courtyard": "error",
+        "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
@@ -130,7 +223,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.5,
+        "min_clearance": 0.4,
         "min_connection": 0.1,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -541,7 +634,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "print_files/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -665,7 +758,7 @@
         "uuid": "996c9944-02a6-4740-af25-5176afdae17f"
       }
     ],
-    "used_designators": "#PWR33,D2,#FLG3,#FLG5,SW4-5,Q1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

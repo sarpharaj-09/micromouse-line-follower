@@ -1,0 +1,51 @@
+(footprint "MountingHole_3.2mm_M3_Pad"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Mounting hole for M3 screw, 3.2 mm drill, 6.4 mm plated pad")
+  (tags "mounting hole 3.2mm M3")
+
+  (property "Reference" "REF**" (at 0 -4.2 0)
+    (layer "F.SilkS")
+    (uuid "d4eeb440-6f7c-4601-93f3-7d0055d98e62")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "MountingHole_3.2mm_M3_Pad" (at 0 4.2 0)
+    (layer "F.Fab")
+    (uuid "9242a82c-f6d6-4d35-bb52-a8fd80e64fd8")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "f9ea2ed1-b91b-419c-8f07-881687e475b5")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -3.45 -3.45)
+    (end 3.45 3.45)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "b72c51de-e43b-4513-bfab-117d86cd2c10")
+  )
+
+  (fp_rect
+    (start -3.2 -3.2)
+    (end 3.2 3.2)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "10fbe5bf-40a2-4151-bbb7-a402b4ed0d5c")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 6.4 6.4)
+    (drill 3.2)
+    (layers "*.Cu" "*.Mask")
+    (uuid "812b2fb3-3ad4-4e0a-bbe2-ab38a97b4cae")
+  )
+
+)
