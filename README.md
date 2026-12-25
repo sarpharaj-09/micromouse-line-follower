@@ -2,13 +2,13 @@
 
 <p align="center">
   <img src="media/V1/bot_top_view.jpg" alt="Micromouse Robot - Top View" width="500"/>
-  <img src="ESP32/media/images/orthograph_view.png" alt="ESP32 PCB v2.1 - Orthographic 3D View" width="500"/>
+  <img src="hardware/ESP32/media/images/orthograph_view.png" alt="ESP32 PCB v2.1 - Orthographic 3D View" width="500"/>
   <br><em>Previous assembled robot (left) and the new ESP32 PCB v2.1 3D assembly (right)</em>
 </p>
 
 <p align="center">
-  <img src="ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="48%"/>
-  <img src="ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="48%"/>
+  <img src="hardware/ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="48%"/>
+  <img src="hardware/ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="48%"/>
   <br><em>PCB v2.1 multi-angle views, including the QTR sensor add-on</em>
 </p>
 
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Arduino-Nano-blue?logo=arduino" alt="Arduino Nano"/>
   <img src="https://img.shields.io/badge/ESP32-Ready-orange?logo=espressif" alt="ESP32"/>
   <img src="https://img.shields.io/badge/C++-Professional-yellow?logo=cplusplus" alt="C++"/>
-  <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License"/>
+  <img src="https://img.shields.io/badge/License-No_repository_license-lightgrey" alt="License"/>
   <img src="https://img.shields.io/badge/Status-Developing-orange" alt="Status"/>
   <img src="https://img.shields.io/badge/PCB-Design_Completed-brightgreen" alt="PCB Design Completed"/>
 </p>
@@ -346,16 +346,16 @@ START
 #### ESP32 PCB v2.1
 
 <p align="center">
-  <img src="ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="700"/>
+  <img src="hardware/ESP32/media/images/pcb_v2.1_views.png" alt="ESP32 Micromouse PCB v2.1 multi-angle assembly and board views" width="700"/>
   <br><em>ESP32 PCB v2.1 - assembled robot and board views</em>
 </p>
 
 <p align="center">
-  <img src="ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="700"/>
+  <img src="hardware/ESP32/media/images/pcb_v2.1_with_QTR_views.png" alt="ESP32 Micromouse PCB v2.1 with QTR sensor add-on from multiple angles" width="700"/>
   <br><em>ESP32 PCB v2.1 with the QTR sensor add-on and printed bracket</em>
 </p>
 
-**PCB v2.1 Design Files:** [KiCad project](ESP32/pcb_v2.0/) | [3D STEP model](ESP32/pcb_v2.1/pcb_v2.1.step) | [ESP32 documentation](ESP32/README.MD)
+**PCB v2.1 Design Files:** [KiCad project](hardware/ESP32/pcb_v2.1/) | [3D STEP model](hardware/ESP32/pcb_v2.1/3d_with_wire.step) | [ESP32 documentation](hardware/ESP32/README.MD)
 
 ---
 
@@ -376,21 +376,9 @@ START
 | 📊 Sensor Response | Real-time sensor data and adjustment behavior |
 
 <p align="center">
-  <strong>Circuit Schematic - Arduino Nano PCB v1</strong><br>
-  <img src="Arduino_Nano/pcb_v1/lineMazeSolver-F_Cu.pdf" alt="PCB Layout" width="400"/>
+  <strong>Circuit Schematic - Arduino Nano PCB v2.0</strong><br>
+  <img src="hardware/Arduino_Nano/pcb_v2.0/lineMazeSolver-F_Cu.pdf" alt="PCB Layout" width="400"/>
   <br><em>Complete circuit design with sensor and motor connections</em>
-</p>
-
-<p align="center">
-  <strong>Sensor Array Configuration</strong><br>
-  <img src="docs/diagrams/qtr_sensor_layout.png" alt="QTR Sensor Layout" width="400"/>
-  <br><em>8-channel sensor positioning and calibration pattern</em>
-</p>
-
-<p align="center">
-  <strong>Control Flow & Decision Making</strong><br>
-  <img src="docs/diagrams/maze_algorithm_flowchart.png" alt="Algorithm Flow" width="400"/>
-  <br><em>Maze navigation logic and path optimization process</em>
 </p>
 
 ---
@@ -414,7 +402,7 @@ START
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/micromouse-line-follower.git
+git clone https://github.com/sarpharaj-09/micromouse-line-follower.git
 cd micromouse-line-follower
 
 # Open in VS Code with PlatformIO
@@ -424,7 +412,7 @@ code .
 #### 2. Dependencies Installation
 
 ```bash
-cd micromouse_v1/micromouse_v1
+cd code/micromouse_v1
 
 # Install required libraries
 pio pkg install
@@ -437,7 +425,7 @@ pio pkg install
 
 #### 3. Hardware Configuration
 
-Update pin definitions in `src/main.cpp`:
+Update pin definitions in `code/micromouse_v1/src/main.cpp` or `code/micromouse_v1/src/vector_Black_line.cpp`:
 
 ```cpp
 #define AIN1 4      // Motor 1 direction
@@ -465,9 +453,6 @@ pio run
 
 # Upload to Arduino Nano
 pio run -t upload
-
-# Upload to ESP32 (if configured)
-pio run -e esp32 -t upload
 
 # Monitor serial output for debugging
 pio device monitor --baud 9600
@@ -521,7 +506,7 @@ pio device monitor --baud 9600
 #### Sensor Calibration
 ```bash
 # Run QTR sensor test
-# Location: testing_phase_code/Nano_test_code/QTR_test/QTR_test.ino
+# Location: test_code/Nano_test_code/QTR_test/QTR_test.ino
 # Displays raw sensor values in Serial Monitor
 # Helps verify sensor alignment and calibration
 ```
@@ -529,7 +514,7 @@ pio device monitor --baud 9600
 #### Motor Testing
 ```bash
 # Run motor driver test
-# Location: testing_phase_code/Nano_test_code/Moter_test/Moter_test.ino
+# Location: test_code/Nano_test_code/Moter_test/Moter_test.ino
 # Tests forward, backward, and turn functions
 # Verifies motor responses and pin connections
 ```
@@ -537,7 +522,7 @@ pio device monitor --baud 9600
 #### PID Tuning
 ```bash
 # Via Bluetooth Serial (if enabled)
-# Location: testing_phase_code/Nano_test_code/PID_Bluethooth/PID_Bluethooth.ino
+# Location: test_code/Nano_test_code/PID_Bluethooth/PID_Bluethooth.ino
 # Real-time adjustment of Kp and Kd values
 # Immediate feedback on motor response
 ```
@@ -545,7 +530,7 @@ pio device monitor --baud 9600
 #### Serial Plotter Visualization
 ```bash
 # Run plotter data stream
-# Location: testing_phase_code/Nano_test_code/plotter/plotter.ino
+# Location: test_code/Nano_test_code/plotter/plotter.ino
 # Visualize sensor and control data in Arduino IDE Serial Plotter
 ```
 
@@ -614,55 +599,35 @@ pio device monitor --baud 9600
 
 ```
 micromouse-line-follower/
-│
-├── Arduino_Nano/                 # Arduino Nano PCB Design (KiCAD)
-│   └── pcb_v1/
-│       ├── kikad_dsign.*         # Schematic and PCB layout files
-│       ├── DM-OLED096-636/       # OLED display component library
-│       ├── ESP32-DEVKIT-V1/      # MCU footprint library
-│       ├── MP1584_buck/          # Buck converter module
-│       └── 3D Models (STEP)      # Mechanical reference
-│
-├── ESP32/                        # ESP32 PCB Design (KiCAD)
-│   ├── pcb_v2.0/
-│   │   ├── pcb_v2.1.kicad_pro   # KiCAD project
-│   │   ├── pcb_v2.1.kicad_pcb   # PCB layout
-│   │   ├── pcb_v2.1.kicad_sch   # Top-level schematic
-│   │   └── *.kicad_sch          # Subsystem schematics
-│   ├── media/
-│   │   ├── images/              # PCB renders
-│   │   └── video/               # Development recordings
-│   └── README.MD                # ESP32-specific documentation
-│
-├── micromouse_v1/                # Firmware Project (PlatformIO)
-│   └── micromouse_v1/
-│       ├── platformio.ini        # Build and library configuration
+├── code/
+│   └── micromouse_v1/           # Arduino Nano / Seeeduino PlatformIO project
+│       ├── platformio.ini        # Build environments and dependencies
 │       ├── src/
-│       │   ├── main.cpp          # Primary firmware with maze-solving logic
-│       │   ├── vector_Black_line.cpp    # Helper functions (variant)
-│       │   └── vector_line_following.cpp # Path optimization
-│       ├── lib/
-│       │   ├── QTRSensors/       # QTR sensor library (Pololu)
-│       │   └── TB6612FNG/        # Motor driver library (SparkFun)
-│       ├── test/
-│       │   ├── main.cpp          # Unit tests
-│       │   └── BlackLine/        # Test variants
-│       └── include/              # External dependencies
-│
-├── testing_phase_code/           # Standalone Test & Calibration Code
+│       │   ├── main.cpp         # Earlier maze-solving firmware
+│       │   └── vector_Black_line.cpp # Primary black-line implementation
+│       ├── lib/                 # Bundled QTR and TB6612 libraries
+│       └── test/                # Experimental line-following and unit-test sources
+├── hardware/
+│   ├── Arduino_Nano/
+│   │   ├── pcb_v2.0/           # Current Nano KiCad project
+│   │   ├── 3d/                 # Nano PCB STEP model
+│   │   └── old/                # Earlier PCB revision
+│   └── ESP32/
+│       ├── pcb_v2.1/           # ESP32 KiCad project
+│       ├── library/            # Symbols, footprints, and 3D models
+│       ├── media/              # PCB renders, images, and videos
+│       └── README.MD           # ESP32-specific documentation
+├── test_code/
 │   ├── ESP32_test_code/
-│   │   └── qtrSensor.ino         # QTR sensor testing for ESP32
+│   │   └── qtrSensor.ino       # ESP32 eight-channel QTR test
 │   └── Nano_test_code/
-│       ├── Moter_test/           # Motor driver functionality tests
-│       ├── QTR_test/             # Sensor calibration and verification
-│       ├── PID_Bluethooth/       # Real-time PID parameter tuning
-│       ├── plotter/              # Serial data for visualization
-│       └── Speed_calibration/    # Motor speed profiling
-│
-├── media/                        # Project media and documentation
-│   └── V1/                       # Version 1 images and videos
-│
-└── README.md                     # This file
+│       ├── Moter_test/         # TB6612 motor test
+│       ├── PID_Bluethooth/     # PID tuning experiment
+│       ├── QTR_test/           # QTR sensor test
+│       └── plotter/            # Serial plotting experiment
+├── media/
+│   └── V1/                     # Version 1 robot images and demo video
+└── README.md
 ```
 
 ---
@@ -673,17 +638,18 @@ micromouse-line-follower/
 
 | Document | Location | Description |
 |----------|----------|-------------|
-| Circuit Schematic | Arduino_Nano/pcb_v1/ | PCB design and electrical connections |
-| Component Datasheets | lib/ | QTR-8A, TB6612FNG specifications |
-| Firmware Source | src/main.cpp | Complete maze-solving algorithm |
-| Test Utilities | testing_phase_code/ | Calibration and debugging tools |
+| Nano Circuit Schematic | hardware/Arduino_Nano/pcb_v2.0/ | Nano PCB design and electrical connections |
+| ESP32 Circuit Schematic | hardware/ESP32/pcb_v2.1/ | ESP32 PCB design and electrical connections |
+| Component Libraries | code/micromouse_v1/lib/ | Bundled QTR-8A and TB6612FNG libraries |
+| Firmware Source | code/micromouse_v1/src/ | Nano maze-solving firmware |
+| Test Utilities | test_code/ | Nano and ESP32 calibration and debugging tools |
 
 ### Development Resources
 
 | Resource | Type | Purpose |
 |----------|------|---------|
-| Pin Configuration | Code documentation | Hardware pin mapping reference |
-| PID Parameters | Comments in main.cpp | Tuning guide for control system |
+| ESP32 Pin Configuration | hardware/ESP32/media/images/pin_config.md | Hardware pin mapping reference |
+| PID Parameters | Comments in code/micromouse_v1/src/ | Tuning guide for control system |
 | Sensor Thresholds | Calibration output | Black/white line discrimination values |
 | Algorithm Flow | ASCII diagrams | Navigation logic visualization |
 
@@ -725,31 +691,7 @@ micromouse-line-follower/
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-```
-MIT License
-
-Copyright (c) 2025 Micromouse Project Contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+No repository-wide license file is currently included. Third-party libraries retain their original licenses; refer to the bundled license files and component datasheets.
 
 ---
 
@@ -780,8 +722,8 @@ This project represents collaborative effort in autonomous robotics and embedded
 If this project inspired you or contributed to your learning in autonomous robotics and line-following systems, please show your support by giving it a star on GitHub!
 
 <p align="center">
-  <a href="https://github.com/yourusername/micromouse-line-follower">
-    <img src="https://img.shields.io/github/stars/yourusername/micromouse-line-follower?style=for-the-badge&logo=github" alt="GitHub Stars"/>
+  <a href="https://github.com/sarpharaj-09/micromouse-line-follower">
+    <img src="https://img.shields.io/github/stars/sarpharaj-09/micromouse-line-follower?style=for-the-badge&logo=github" alt="GitHub Stars"/>
   </a>
 </p>
 
@@ -797,5 +739,5 @@ If this project inspired you or contributed to your learning in autonomous robot
 </p>
 
 <p align="center">
-  <sub>Last updated: May 2026 | Active Development</sub>
+  <sub>Last updated: December 2026 | Active Development</sub>
 </p>
